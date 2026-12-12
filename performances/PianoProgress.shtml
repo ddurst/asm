@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>ASM presents Piano in Progress (December 17, 2026) | Performances | Anti-Social Music</title>
+	<link rel="canonical" href="https://antisocialmusic.org/performances/PianoProgress.shtml" />
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="imagetoolbar" content="false" />
+	<meta name="author" content="Anti-Social Music" />
+	<meta name="robots" content="index, follow" />
+	<meta http-equiv="X-UA-Compatible" content="IE=7" />
+	<meta property="og:site_name" content="Anti-Social Music" />
+	<meta property="og:url" content="https://antisocialmusic.org/performances/PianoProgress.shtml" />
+	<meta property="og:title" content="ASM presents Piano in Progress" />
+	<meta property="og:image" content="https://antisocialmusic.org/ASM_social.jpg" />
+	<link rel="SHORTCUT ICON" href="/favicon.ico" type="image/x-icon" />
+	<link rel="image_src" href="https://antisocialmusic.org/ASM_social.jpg" />
+	<meta name="description" content="Anti-Social Music, Inc., is a non-profit collective of composers and performers created for the purpose of presenting new music by emerging, primarily New York-based musicians." />
+
+	<link rel="stylesheet" href="/styles/init.css" type="text/css" />
+	<link rel="stylesheet" href="/styles/subpage.css" type="text/css" />
+	<!--[if IE 6]>
+	<link rel="stylesheet" href="/styles/ie6.css" type="text/css" />
+	<![endif]-->
+	<!--[if IE 7]>
+	<link rel="stylesheet" href="/styles/ie7.css" type="text/css" />
+	<![endif]-->
+	<script type="text/javascript" src="/scripts/asm.js"></script>
+</head>
+<!--#INCLUDE VIRTUAL="/includes/gtag.js"-->
+<body>
+
+<div id="performancespage">
+	<div id="header">
+		<header>
+		<h1>Anti-Social Music</h1>
+		<h2>Next Performance</h2>
+		</header>
+<!--#INCLUDE VIRTUAL="/includes/header_navigation.html"-->
+	</div>
+
+	<div id="content" class="clear">
+	<main>
+		<article>
+
+		<div class="column">
+			<div id="intro">
+<h3>ASM presents</h3><br/>
+<h3 class="mediumprint">Piano in Progress</h3>
+			</div>
+
+			<div id="details">
+
+<p>
+Piano in Progress is a new series showcasing recent new work for piano. In this first concert of the series, pianists <b>Erika Dohi</b>, <b>Thomas Feng</b>, <b>David Friend</b>, and <b>Buck McDaniel</b> perform their own recent original work (also featuring <b>Bill Solomon</b> in a work for two pianos).
+</p>
+
+<p>
+This series celebrates the constantly evolving state of piano music and the innovative ways creative musicians continue to develop to relate to one of our most broadly beloved but fundamentally mysterious instruments.
+</p>
+
+<p>
+Recently, someone affiliated with ASM may or may not have described a piano "an unforgiving Rube Goldberg machine."
+</p>
+
+<p>
+Ridiculous? Not mysterious? Pedestrian, you say? Perhaps you are not familiar with the back check, or the wippen? All pianos have ribs, but not all have lyres. The secret of the jack and knuckle, the hammer shank, the let-off button, regulating button, and of course the upright spoon &ndash; these are all unknown to you.
+</p>
+
+<p>
+<em>YOU</em> thought it was just some colored wooden pieces made into levers that go clunk clunk. You probably don't know about S&eacute;bastien &Eacute;rard's double-escapement, perfected in 1821 and persisting until this day. Smug in your own familiarity&mdash;nay, shadowed in the piano's quiet ubiquity&mdash;you don't know why the piano has multiple strings per note or even why it has a metal frame at all. <strong>Insolence! Arrogance! EDUCATE YOURSELF!</strong>
+</p>
+
+<p>
+If you don't know what any of this means, or if you feel you (or we) may be having a stroke, then this show is for you.
+</p>
+
+<p>
+<b>Thursday, December 17, 2026 at 7:30pm<br/>
+<a href="https://www.google.com/maps/search/?api=1&query=59+Park+Avenue+New+York+10016" target="map">Church of Our Saviour<br/>
+59 Park Ave (near 38th St), 10016<br/>
+New York, NY 10016</a></b><br/>
+FREE ADMISSION
+</p>
+
+<p class="smallprint">
+This program is supported, in part, by public funds from the New York City Department of Cultural Affairs, in partnership with the City Council, and in part with public funds from the New York State Council on the Arts, a state agency.
+</p>
+
+			</div>
+		</div>
+		</article>
+
+		<div class="column">
+			<aside>
+			<div id="photo">
+<img src="/images/performances/pianoprogress.png" alt="ASM present David Friend's Piano in Progress. Thursday, December 17, 2026 at 7:30pm" />
+			</div>
+			</aside>
+
+			<aside id="pastperformances" aria-labelledby="pastperformanceslist">
+<!--#INCLUDE VIRTUAL="/includes/pastperformances.html"-->
+			</aside>
+		</div>
+
+	</main>
+	</div>
+
+<!--#INCLUDE VIRTUAL="/includes/footer.html"-->
+</div>
+
+</body>
+</html>

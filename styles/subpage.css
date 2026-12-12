@@ -887,6 +887,9 @@ body > div {
 #performancespage #intro h3.largeprint {
 	font-size: 48px;
 }
+#performancespage #intro h3.mediumprint {
+	font-size: 36px;
+}
 #performancespage #intro h3.smallprint {
 	font-size: 18px;
 }
